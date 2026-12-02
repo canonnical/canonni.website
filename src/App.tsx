@@ -1,6 +1,7 @@
 import './styles/App.css';
 
 import { Grid, NavLinks, Socials, Typewriter } from './components';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
   return (
@@ -11,6 +12,7 @@ export default function App() {
         <Typewriter />
         <Socials />
       </div>
+      <Analytics />
     </main>
   );
 }
